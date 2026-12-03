@@ -4,3 +4,4 @@
 - `1-listit`: lists the contents of the current directory.
 - `1-listit`: lists the contents of the current directory.
 - `2-bring_me_home`: changes the working directory to the home directory.
+- `2-bring_me_home`: changes the working directory to the home directory.
